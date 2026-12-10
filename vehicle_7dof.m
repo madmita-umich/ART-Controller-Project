@@ -20,7 +20,7 @@ function [dx, out] = vehicle_7dof(t, x, u, veh, tire)
 %     u(5:8)  drive(+)/brake(-) torque at each wheel [N m]
 %
 %   Output struct out: Fz, alpha, kappa, Fx/Fy (tire frame), Fx_b/Fy_b
-%   (body frame), ax, ay (accelerometer, body frame), beta, Mz.
+%   (body frame), ax, ay (accelerometer, body frame), r (yaw rate), beta, Mz.
 %
 %   Usage with ode45:
 %     load vehicle_params.mat; load tire_params.mat
@@ -103,7 +103,7 @@ function [dx, out] = vehicle_7dof(t, x, u, veh, tire)
     if nargout > 1
         out = struct('Fz', Fz, 'alpha', alpha, 'kappa', kappa, ...
                      'Fx', Fx, 'Fy', Fy, 'Fx_b', Fx_b, 'Fy_b', Fy_b, ...
-                     'ax', Ax, 'ay', Ay, 'Mz', Mz, ...
+                     'ax', Ax, 'ay', Ay, 'Mz', Mz, 'r', r, ...
                      'beta', atan2(Vy, max(abs(Vx), 0.1)));
     end
 end

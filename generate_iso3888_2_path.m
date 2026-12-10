@@ -28,9 +28,15 @@ function [path_X, path_Y] = generate_iso3888_2_path(dx_resolution)
     sigma1 = 1.8;
     sigma2 = 1.8;
 
+    % Transitions are centred in the MIDDLE of each lane-change section, so
+    % the path stays in the entry lane up to x1 and is fully in the offset
+    % lane from x2 to x3 (99% of the offset within +/-4.8 m of the centre).
+    xc1 = 0.5 * (x1 + x2);
+    xc2 = 0.5 * (x3 + x4);
+
     % Sigmoidal double lane change profile formulation
-    term1 = 0.5 * (1 + tanh((path_X - x1) / sigma1));
-    term2 = 0.5 * (1 + tanh((path_X - x3) / sigma2));
+    term1 = 0.5 * (1 + tanh((path_X - xc1) / sigma1));
+    term2 = 0.5 * (1 + tanh((path_X - xc2) / sigma2));
 
     path_Y = y_offset * (term1 - term2);
-end
+end

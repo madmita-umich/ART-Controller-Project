@@ -28,15 +28,21 @@ function [Fx, Fy, info] = pacejka_tire(kappa, alpha, Fz, tire)
     Fzs = max(Fz, 1);                 % avoids division by zero in B
     dfz = (Fzs - tire.Fz0) ./ tire.Fz0;
 
+    % Per-wheel friction (e.g. split-mu) may be given as a row or column;
+    % force it to match Fz so implicit expansion cannot build a 4x4 matrix.
+    muy0 = tire.muy0;  mux0 = tire.mux0;
+    if numel(muy0) > 1, muy0 = reshape(muy0, size(Fzs)); end
+    if numel(mux0) > 1, mux0 = reshape(mux0, size(Fzs)); end
+
     % ---------------- Lateral, pure slip ----------------
-    Dy = tire.muy0 .* (1 + tire.pDy2 .* dfz) .* Fzs;
+    Dy = muy0 .* (1 + tire.pDy2 .* dfz) .* Fzs;
     Ky = tire.a3 .* sin(2 .* atan(Fzs ./ tire.a4));
     By = Ky ./ (tire.Cy .* Dy);
     xy = By .* alpha;
     Fy0 = Dy .* sin(tire.Cy .* atan(xy - tire.Ey .* (xy - atan(xy))));
 
     % ---------------- Longitudinal, pure slip ----------------
-    Dx = tire.mux0 .* (1 + tire.pDx2 .* dfz) .* Fzs;
+    Dx = mux0 .* (1 + tire.pDx2 .* dfz) .* Fzs;
     Kx = tire.CKx .* Fzs;
     Bx = Kx ./ (tire.Cx .* Dx);
     xx = Bx .* kappa;
