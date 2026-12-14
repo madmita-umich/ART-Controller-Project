@@ -1,9 +1,6 @@
 # ART controller (Code_ades): feedback on a_y,des
 
-Feedforward + gain-scheduled PI control of active rear toe (ART). The
-feedforward and the feedback both use the steady-state target a_y,des
-(feedback error e = a_y,des - a_y). The earlier model-following version is in
-../Code (backup in ../Code_backup_2026-12-11).
+Feedforward + gain-scheduled PI control of active rear toe (ART).
 
 ## Workflow
 
