@@ -5,11 +5,6 @@ function [veh, tire, act] = get_art_params()
 %
 %   All test scripts call this instead of hardcoding their own copies, so
 %   every result in the report comes from the same parameter set.
-%
-%   NOTE: vehicle_params.mat / tire_params.mat contain a DIFFERENT set
-%   (m = 1550, L = 2.74, a3 = 75000, Ex = +0.5, CKx = 20, act_rate = 20 deg/s,
-%   ...). The values below are the ones every script has used so far. If the
-%   .mat set is the intended one, load it here instead and all scripts follow.
 
     %% Vehicle
     veh.m     = 1500;          % Total mass [kg]

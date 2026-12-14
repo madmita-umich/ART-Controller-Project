@@ -1,55 +1,55 @@
-# ART-Controller-Project
+# ART controller (Code_ades): feedback on a_y,des
 
-ME568 (Vehicle Control Systems) — Active Rear Toe (ART) control for understeer regulation.
-Feedforward-augmented, gain-scheduled PI controller tracking a target lateral acceleration
-surface, evaluated on a 7-DOF vehicle model with Pacejka tires.
+Feedforward + gain-scheduled PI control of active rear toe (ART). The
+feedforward and the feedback both use the steady-state target a_y,des
+(feedback error e = a_y,des - a_y). The earlier model-following version is in
+../Code (backup in ../Code_backup_2026-12-11).
 
-## Layout
+## Workflow
 
-| File | Purpose |
-|---|---|
-| `get_art_params.m` | Single source of vehicle, tire and actuator parameters (incl. per-axle cornering stiffness and passive `Kus`) |
-| `vehicle_7dof.m` | 7-DOF plant (Vx, Vy, r, 4 wheel spins) + global X, Y, psi; SAE axes |
-| `pacejka_tire.m` | Magic Formula tire, load sensitivity, cosine combined slip; per-wheel mu supported (used by the vehicle model) |
-| `pacejka96_simple_tire.m` | Standalone Pacejka '96 tire with hardcoded coefficients, only for the tire-curve plot |
-| `simulate_actuator.m` | 2nd-order rear-toe actuator with delay, rate and position limits (batch or single-step) |
-| `ackermann_rear_splitter.m` | Central rear-toe command -> left/right rear wheel angles (geometric, valid for both turn directions) |
-| `kus_des_schedule.m` | Speed-dependent target understeer gradient: -1.0 deg/g below 10 m/s (agility), 2.5 deg/g above 25 m/s (stability), cosine blend |
-| `generate_ay_des_surface.m` | Target a_y(Vx, delta_f) table using `kus_des_schedule`, capped at mu*g |
-| `lookup_ay_des.m` | Clamped lookup into the target surface |
-| `art_controller.m` | FF + gain-scheduled PI(D) tracking the reference model + back-calculation anti-windup + grip-limit fade; optional `Kp_override`/`Ki_override`/`Td_override` for tuning |
-| `speed_controller.m` | PI + resistive-force feedforward on front-wheel torque; holds Vx constant in every test |
-| `reference_model.m` | Model-following target: linear single-track model with the desired gradient Kus_des(Vx); its steady state equals the lookup surface. Tracked by the controller and used by the sine-steer evaluation |
-| `sine_steer_sim.m` | Core constant-speed sinusoidal steer simulation; returns gain/phase of a_y vs a_y,ref, RMS error, actuator usage |
-| `sine_tuning_cost.m` | Weighted multi-frequency sine-steer cost used by the tuning script |
-| `pure_pursuit_driver.m` | Closed-loop path-following driver |
-| `generate_iso3888_1_path.m` | ISO 3888-1 double lane change reference path + cone lane geometry (used by the DLC test) |
-| `generate_iso3888_2_path.m` | ISO 3888-2 obstacle-avoidance path (shorter, beyond the grip limit at 80 km/h; not used by default) |
+1. tune_gains.m          Tunes all feedback controllers with one cost and one
+                         search method, at 10/20/30/40 m/s:
+                           P  (FF off)  -> Kp_P
+                           PI (FF off)  -> Kp_PI,   Ki_PI
+                           PI (FF on)   -> Kp_FFPI, Ki_FFPI
+                         -> tuned_gains.mat (read by art_controller.m).
+                         tune_gains({'P'}) re-tunes only the ones listed.
+2. run_ablation_study.m  Ablation P -> PI -> PI+GS -> PI+GS+FF (+ passive,
+                         FF only) on the ISO 3888-1 DLC, a J-turn and three
+                         step steers (10/25/35 m/s), all scored against
+                         a_y,des. Each rung uses the gains
+                         tuned for its own configuration.
+                         -> printed tables, ablation_study_results.mat,
+                         ablation_study_1..5.png
 
-## Test scripts
+## Files
 
-| Script | Test |
-|---|---|
-| `test_actuator_and_splitter.m` | Actuator step response, Ackermann splitter sweep |
-| `plot_reference_and_tire_curves.m` | Target surface, Pacejka '96 combined-slip curves |
-| `test_step_steer_ff_vs_pi.m` | Step steer: passive vs baseline PI vs feedforward-only |
-| `test_step_steer_full_vs_pi.m` | Step steer: baseline PI vs full controller |
-| `test_double_lane_change.m` | ISO 3888-1 double lane change at 80 km/h, with cone-lane hit check |
-| `test_jturn.m` | J-turn limit handling at 80 km/h |
-| `test_split_mu.m` | Step steer on split-mu (0.9 / 0.3) |
-| `check_plant_openloop.m` | Open-loop integrated plant check with ode45 (no speed controller) |
-| `test_sine_steer.m` | Sinusoidal steer frequency sweep (gain/phase of a_y vs target): passive vs baseline PI vs full |
-| `tune_pi_gains_sine.m` | Tuning at each schedule speed on sinusoidal steer: 9x9 loop-gain grid (Kp*G, Ki*G), fminsearch refinement, then a Td sweep for the D term; prints the gain tables, saves `tuned_gains.mat` |
+Vehicle and environment
+- get_art_params.m          all vehicle, tire and actuator parameters
+- vehicle_7dof.m            7-DOF vehicle model (Vx, Vy, r, 4 wheel spins + X, Y, psi)
+- pacejka_tire.m            Pacejka tire model with combined slip
+- simulate_actuator.m       rear-toe actuator (2nd order, delay, rate/position limits)
+- ackermann_rear_splitter.m central rear angle -> left/right rear wheel angles
+- speed_controller.m        holds the test speed (front-wheel drive torque)
+- pure_pursuit_driver.m     path-following driver for the DLC
+- generate_iso3888_1_path.m ISO 3888-1 double lane change path and cone lanes
 
-Controller ablation flags: `FF_on`, `GS_on`, `AW_on`, optional `FB_on` (0 = pure feedforward) and
-optional `D_on` (filtered derivative on the measured a_y, Kd = Kp*Td; default 0 = PI).
+Target and controller
+- kus_des_schedule.m        speed-dependent target understeer gradient
+- generate_ay_des_surface.m target a_y,des(Vx, delta_f) lookup surface
+- lookup_ay_des.m           bilinear lookup of a_y,des
+- art_controller.m          feedforward + gain-scheduled P/PI, anti-windup,
+                            grip-limit fade, straight-line reset
 
-All closed-loop test scripts hold the entry speed with `speed_controller` (front-wheel torque).
+Tuning and evaluation
+- sine_steer_sim.m          sinusoidal-steer test
+- step_hold_sim.m           step steer and hold test
+- sine_tuning_cost.m        sine-steer part of the cost
+- combined_tuning_cost.m    sine + step-and-hold cost used by tune_gains.m
+- ablation_sim.m            one closed-loop run + metrics (incl. achieved
+                            understeer gradient for the step tests)
 
-## Tuning workflow
-
-1. Run `tune_pi_gains_sine.m` (FF off, fixed trial gains, sinusoidal steer at 0.25-1 Hz with
-   low frequencies weighted more, target a_y amplitude 4 m/s^2, error measured against the
-   reference model; grid search + refinement per schedule speed).
-2. Paste the printed `Kp_table` / `Ki_table` into `art_controller.m`.
-3. Check with `test_sine_steer.m`, then run the evaluation tests (step steer, DLC, J-turn, split-mu).
+## Results
+- tuned_gains.mat           gain tables (also holds the two original tuning
+                            runs as src_combined and src_ablation)
+- ablation_study_results.mat, ablation_study_1..5.png

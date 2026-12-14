@@ -18,15 +18,6 @@ function [dx, out] = vehicle_7dof(t, x, u, veh, tire)
 %     u(1:4)  road-wheel steer angles [FL FR RL RR] [rad]
 %             (rear entries are the active rear toe commands)
 %     u(5:8)  drive(+)/brake(-) torque at each wheel [N m]
-%
-%   Output struct out: Fz, alpha, kappa, Fx/Fy (tire frame), Fx_b/Fy_b
-%   (body frame), ax, ay (accelerometer, body frame), r (yaw rate), beta, Mz.
-%
-%   Usage with ode45:
-%     load vehicle_params.mat; load tire_params.mat
-%     V0 = 20; x0 = [V0; 0; 0; V0/veh.Rw*ones(4,1); 0; 0; 0];
-%     ufun = @(t,x) [deg2rad(2)*[1;1]; 0; 0; zeros(4,1)];
-%     [T, X] = ode45(@(t,x) vehicle_7dof(t, x, ufun, veh, tire), [0 5], x0);
 
     if isa(u, 'function_handle'), u = u(t, x); end
     u = u(:);

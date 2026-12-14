@@ -5,16 +5,13 @@ function [J, detail] = sine_tuning_cost(Vx, flags, art_active, cfg)
 %
 %   Runs sine_steer_sim at each frequency in cfg.f_list and combines
 %
-%     J = sum_f w_f * [ rms(a_y,ref - a_y)/ay_amp           tracking
+%     J = sum_f w_f * [ rms(a_y,des - a_y)/ay_amp           tracking
 %                       + w_rate * (time at rate limit)       actuator rate
 %                       + w_dr   * peak(delta_r)/pos_lim ]    actuator range
 %         / sum_f w_f
 %
-%   a_y,ref is the reference-model target (reference_model.m), the same
-%   signal the controller tracks. Unstable runs return J = Inf.
-%
-%   cfg fields: f_list, f_weight, ay_amp, w_rate, w_dr, pos_lim_deg, sim_opts
-%   detail: per-frequency rms_e, rate_frac, dr_peak, gain, phase_deg
+%   The tracking error is measured against the steady-state target a_y,des,
+%   the signal the controller tracks. Unstable runs return J = Inf.
 
     nf = numel(cfg.f_list);
     detail = struct('rms_e', nan(1,nf), 'rate_frac', nan(1,nf), 'dr_peak', nan(1,nf), ...

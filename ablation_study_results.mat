@@ -1,0 +1,2785 @@
+# Created by Octave 8.4.0, Sat Dec 12 19:06:38 2026 EST <root@vm>
+# name: M
+# type: cell
+# rows: 5
+# columns: 6
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+1.3365197846536683
+
+
+# name: ay_pk
+# type: scalar
+6.7608925785420118
+
+
+# name: beta_pk
+# type: scalar
+1.0359644225916491
+
+
+# name: r_pk
+# type: scalar
+20.363668207809553
+
+
+# name: dr_pk
+# type: scalar
+0
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+0.01976501695270827
+
+
+# name: path_rms
+# type: scalar
+0.20815890494566308
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+1.3906942781836222
+
+
+# name: ay_pk
+# type: scalar
+9.2544238520038036
+
+
+# name: beta_pk
+# type: scalar
+4.2671766150926453
+
+
+# name: r_pk
+# type: scalar
+32.594020455756628
+
+
+# name: dr_pk
+# type: scalar
+0
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+1.1422655221912756
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+45.862476698697478
+
+
+# name: t90
+# type: scalar
+0.39200000000000002
+
+
+# name: beta_ss
+# type: scalar
+-1.8861282708525908
+
+
+# name: ay_ss
+# type: scalar
+8.6677344778087289
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+5.9339528270587136
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.75707228464082255
+
+
+# name: ay_pk
+# type: scalar
+6.3108347975264785
+
+
+# name: beta_pk
+# type: scalar
+3.7283026771959409
+
+
+# name: r_pk
+# type: scalar
+34.984240218405134
+
+
+# name: dr_pk
+# type: scalar
+0
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.80372599261636457
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.048523733512007006
+
+
+# name: t90
+# type: scalar
+0.14400000000000002
+
+
+# name: beta_ss
+# type: scalar
+3.6599867883738995
+
+
+# name: ay_ss
+# type: scalar
+6.0895724303940044
+
+
+# name: ay_tgt
+# type: scalar
+6.8932984230103722
+
+
+# name: Kus_ach
+# type: scalar
+0.87064095841453271
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+1.2656578659634052
+
+
+# name: ay_pk
+# type: scalar
+7.5623602330015576
+
+
+# name: beta_pk
+# type: scalar
+1.5819384448989282
+
+
+# name: r_pk
+# type: scalar
+19.627517706250078
+
+
+# name: dr_pk
+# type: scalar
+0
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-1.3707895033407553
+
+
+# name: ay_os
+# type: scalar
+1.5845111306036319
+
+
+# name: r_os
+# type: scalar
+16.231793297828357
+
+
+# name: t90
+# type: scalar
+0.23799999999999999
+
+
+# name: beta_ss
+# type: scalar
+-1.3790291545951936
+
+
+# name: ay_ss
+# type: scalar
+7.3486386057386746
+
+
+# name: ay_tgt
+# type: scalar
+5.9778491023979257
+
+
+# name: Kus_ach
+# type: scalar
+1.5669916645816031
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.61502244870362799
+
+
+# name: ay_pk
+# type: scalar
+8.7719026759942089
+
+
+# name: beta_pk
+# type: scalar
+3.8446668364356311
+
+
+# name: r_pk
+# type: scalar
+20.917347513997882
+
+
+# name: dr_pk
+# type: scalar
+0
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.24800375959640839
+
+
+# name: ay_os
+# type: scalar
+0.91311092557217766
+
+
+# name: r_os
+# type: scalar
+56.169871522183669
+
+
+# name: t90
+# type: scalar
+0.30400000000000005
+
+
+# name: beta_ss
+# type: scalar
+-2.4476837328175116
+
+
+# name: ay_ss
+# type: scalar
+8.106795510018447
+
+
+# name: ay_tgt
+# type: scalar
+7.8587917504220313
+
+
+# name: Kus_ach
+# type: scalar
+2.3871666797124038
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+0.73205315121504855
+
+
+# name: ay_pk
+# type: scalar
+6.4275134112472081
+
+
+# name: beta_pk
+# type: scalar
+0.50331599310537367
+
+
+# name: r_pk
+# type: scalar
+17.544673233653263
+
+
+# name: dr_pk
+# type: scalar
+0.76580638735637185
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+-0.0060252824095935464
+
+
+# name: path_rms
+# type: scalar
+0.20327284200372689
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+2.485374470691764
+
+
+# name: ay_pk
+# type: scalar
+9.3138762449717802
+
+
+# name: beta_pk
+# type: scalar
+5.2214041994116638
+
+
+# name: r_pk
+# type: scalar
+35.124491835993148
+
+
+# name: dr_pk
+# type: scalar
+1.643200949236161
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+2.9068574039514297
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+98.110927876676143
+
+
+# name: t90
+# type: scalar
+0.28600000000000003
+
+
+# name: beta_ss
+# type: scalar
+-1.8579314253930084
+
+
+# name: ay_ss
+# type: scalar
+6.903142596048581
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+8.2946648193199906
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.65835853814999978
+
+
+# name: ay_pk
+# type: scalar
+6.2413331209030245
+
+
+# name: beta_pk
+# type: scalar
+3.5352627837063237
+
+
+# name: r_pk
+# type: scalar
+35.822870690590761
+
+
+# name: dr_pk
+# type: scalar
+0.63214367386881443
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.65687695729481288
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.055530054022168152
+
+
+# name: t90
+# type: scalar
+2.2359999999999998
+
+
+# name: beta_ss
+# type: scalar
+3.4714149073684659
+
+
+# name: ay_ss
+# type: scalar
+6.2332726459394028
+
+
+# name: ay_tgt
+# type: scalar
+6.8901496032342164
+
+
+# name: Kus_ach
+# type: scalar
+0.49185974687692213
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.9152303155662862
+
+
+# name: ay_pk
+# type: scalar
+7.4309420385659442
+
+
+# name: beta_pk
+# type: scalar
+1.1748769487686259
+
+
+# name: r_pk
+# type: scalar
+20.567154823283207
+
+
+# name: dr_pk
+# type: scalar
+0.72707912828602572
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.91739610794804549
+
+
+# name: ay_os
+# type: scalar
+1.4504868445771226
+
+
+# name: r_os
+# type: scalar
+29.854601016553197
+
+
+# name: t90
+# type: scalar
+0.20199999999999996
+
+
+# name: beta_ss
+# type: scalar
+-0.82014986082978991
+
+
+# name: ay_ss
+# type: scalar
+6.8978513019368739
+
+
+# name: ay_tgt
+# type: scalar
+5.9804551939888215
+
+
+# name: Kus_ach
+# type: scalar
+1.8310937279073787
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.78435522734693253
+
+
+# name: ay_pk
+# type: scalar
+9.1124781975437372
+
+
+# name: beta_pk
+# type: scalar
+5.6835954416892251
+
+
+# name: r_pk
+# type: scalar
+27.258609693511303
+
+
+# name: dr_pk
+# type: scalar
+1.4143132711283066
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.23406167294437766
+
+
+# name: ay_os
+# type: scalar
+1.2498635548389245
+
+
+# name: r_os
+# type: scalar
+106.03635482381644
+
+
+# name: t90
+# type: scalar
+0.23399999999999999
+
+
+# name: beta_ss
+# type: scalar
+-2.3937855262525569
+
+
+# name: ay_ss
+# type: scalar
+8.0966763156491997
+
+
+# name: ay_tgt
+# type: scalar
+7.8626146427048127
+
+
+# name: Kus_ach
+# type: scalar
+2.3935436560211856
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+0.7387871713214279
+
+
+# name: ay_pk
+# type: scalar
+6.5339015973795931
+
+
+# name: beta_pk
+# type: scalar
+0.57856710215064455
+
+
+# name: r_pk
+# type: scalar
+18.397237753704619
+
+
+# name: dr_pk
+# type: scalar
+0.96478851973881596
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+-0.011223604585638092
+
+
+# name: path_rms
+# type: scalar
+0.20536322839752311
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+2.5676302837048199
+
+
+# name: ay_pk
+# type: scalar
+9.31609700831347
+
+
+# name: beta_pk
+# type: scalar
+5.5109681165760183
+
+
+# name: r_pk
+# type: scalar
+35.405031073962995
+
+
+# name: dr_pk
+# type: scalar
+4.8921231069202209
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+3.113675327252809
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+87.358348621926083
+
+
+# name: t90
+# type: scalar
+0.28800000000000003
+
+
+# name: beta_ss
+# type: scalar
+-4.7789367773720199
+
+
+# name: ay_ss
+# type: scalar
+6.6963246727471866
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+8.5885369849521158
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.52337560359728386
+
+
+# name: ay_pk
+# type: scalar
+6.5859974389801428
+
+
+# name: beta_pk
+# type: scalar
+3.5608724335421398
+
+
+# name: r_pk
+# type: scalar
+37.934643334728541
+
+
+# name: dr_pk
+# type: scalar
+0.91071563288797497
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.3374620471457066
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.5942817902923947
+
+
+# name: t90
+# type: scalar
+0.89400000000000013
+
+
+# name: beta_ss
+# type: scalar
+3.03004318001615
+
+
+# name: ay_ss
+# type: scalar
+6.540541670874819
+
+
+# name: ay_tgt
+# type: scalar
+6.8780037180205209
+
+
+# name: Kus_ach
+# type: scalar
+-0.27583153627198298
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.64126194898006639
+
+
+# name: ay_pk
+# type: scalar
+7.5320764290370326
+
+
+# name: beta_pk
+# type: scalar
+1.3056421188876068
+
+
+# name: r_pk
+# type: scalar
+20.776601440720711
+
+
+# name: dr_pk
+# type: scalar
+0.82832412642871056
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.18637697688213992
+
+
+# name: ay_os
+# type: scalar
+1.5465419740064537
+
+
+# name: r_os
+# type: scalar
+47.685878674650574
+
+
+# name: t90
+# type: scalar
+0.20799999999999996
+
+
+# name: beta_ss
+# type: scalar
+-0.1196455766276196
+
+
+# name: ay_ss
+# type: scalar
+6.1719114319127177
+
+
+# name: ay_tgt
+# type: scalar
+5.9855344550305789
+
+
+# name: Kus_ach
+# type: scalar
+2.3376657157110263
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.79069488158437029
+
+
+# name: ay_pk
+# type: scalar
+9.1102981672007068
+
+
+# name: beta_pk
+# type: scalar
+5.7020579567835634
+
+
+# name: r_pk
+# type: scalar
+27.079551571794983
+
+
+# name: dr_pk
+# type: scalar
+1.361889446237696
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.25149141058143204
+
+
+# name: ay_os
+# type: scalar
+1.2475372167533356
+
+
+# name: r_os
+# type: scalar
+105.36298266719677
+
+
+# name: t90
+# type: scalar
+0.23399999999999999
+
+
+# name: beta_ss
+# type: scalar
+-2.4288392275001018
+
+
+# name: ay_ss
+# type: scalar
+8.1142523610288073
+
+
+# name: ay_tgt
+# type: scalar
+7.8627609504473712
+
+
+# name: Kus_ach
+# type: scalar
+2.3858176151476949
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+0.75273565330395975
+
+
+# name: ay_pk
+# type: scalar
+6.5263488061735577
+
+
+# name: beta_pk
+# type: scalar
+0.57590851391319986
+
+
+# name: r_pk
+# type: scalar
+18.160796570498935
+
+
+# name: dr_pk
+# type: scalar
+0.84115815694432894
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+-0.010676494286880778
+
+
+# name: path_rms
+# type: scalar
+0.20289021985447425
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+2.5605400313431437
+
+
+# name: ay_pk
+# type: scalar
+9.3152687757477253
+
+
+# name: beta_pk
+# type: scalar
+5.346781735507415
+
+
+# name: r_pk
+# type: scalar
+35.332848190204537
+
+
+# name: dr_pk
+# type: scalar
+4.540607581259045
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+3.1042551239996135
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+88.272483476801327
+
+
+# name: t90
+# type: scalar
+0.28800000000000003
+
+
+# name: beta_ss
+# type: scalar
+-4.5072788536625561
+
+
+# name: ay_ss
+# type: scalar
+6.7057448760003782
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+8.5764991860401167
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.40480692564900317
+
+
+# name: ay_pk
+# type: scalar
+6.8525035906758571
+
+
+# name: beta_pk
+# type: scalar
+3.5571136458518136
+
+
+# name: r_pk
+# type: scalar
+39.430271466314103
+
+
+# name: dr_pk
+# type: scalar
+1.3807399249730772
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.042877722904993275
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.26357134080337019
+
+
+# name: t90
+# type: scalar
+0.57000000000000006
+
+
+# name: beta_ss
+# type: scalar
+2.620094285529071
+
+
+# name: ay_ss
+# type: scalar
+6.8244893222807326
+
+
+# name: ay_tgt
+# type: scalar
+6.8673670451857189
+
+
+# name: Kus_ach
+# type: scalar
+-0.92515735074194916
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.67288218778828535
+
+
+# name: ay_pk
+# type: scalar
+7.5005775923372822
+
+
+# name: beta_pk
+# type: scalar
+1.2712144280636062
+
+
+# name: r_pk
+# type: scalar
+20.666671757034816
+
+
+# name: dr_pk
+# type: scalar
+0.78286200268235917
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.28616328877497865
+
+
+# name: ay_os
+# type: scalar
+1.515581417604138
+
+
+# name: r_os
+# type: scalar
+44.700462572553178
+
+
+# name: t90
+# type: scalar
+0.20799999999999996
+
+
+# name: beta_ss
+# type: scalar
+-0.20259583176098914
+
+
+# name: ay_ss
+# type: scalar
+6.2711594635081296
+
+
+# name: ay_tgt
+# type: scalar
+5.9849961747331442
+
+
+# name: Kus_ach
+# type: scalar
+2.2617348442518672
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.75301872470186992
+
+
+# name: ay_pk
+# type: scalar
+9.0721835058122906
+
+
+# name: beta_pk
+# type: scalar
+5.2596506925981776
+
+
+# name: r_pk
+# type: scalar
+26.158508522149216
+
+
+# name: dr_pk
+# type: scalar
+1.2401685141245355
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+-0.24066588110064197
+
+
+# name: ay_os
+# type: scalar
+1.2102993677933513
+
+
+# name: r_os
+# type: scalar
+97.581706255090126
+
+
+# name: t90
+# type: scalar
+0.23399999999999999
+
+
+# name: beta_ss
+# type: scalar
+-2.407233023464034
+
+
+# name: ay_ss
+# type: scalar
+8.1025500191195849
+
+
+# name: ay_tgt
+# type: scalar
+7.8618841380189393
+
+
+# name: Kus_ach
+# type: scalar
+2.3905591785012401
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+0.37483322924399665
+
+
+# name: ay_pk
+# type: scalar
+6.0567859663923231
+
+
+# name: beta_pk
+# type: scalar
+0.41870078636283975
+
+
+# name: r_pk
+# type: scalar
+16.510350585234963
+
+
+# name: dr_pk
+# type: scalar
+0.8803940110235341
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+0.030215423590463808
+
+
+# name: path_rms
+# type: scalar
+0.22880431914500401
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+1.1230819024393266
+
+
+# name: ay_pk
+# type: scalar
+8.938812703718499
+
+
+# name: beta_pk
+# type: scalar
+1.2076620827451181
+
+
+# name: r_pk
+# type: scalar
+25.763379732402917
+
+
+# name: dr_pk
+# type: scalar
+2.034610529897567
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+1.0529879676445253
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+12.309415127949697
+
+
+# name: t90
+# type: scalar
+0.66599999999999993
+
+
+# name: beta_ss
+# type: scalar
+-0.57521891503043421
+
+
+# name: ay_ss
+# type: scalar
+8.757012032355485
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+5.8433066768353372
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.29527310077626429
+
+
+# name: ay_pk
+# type: scalar
+6.8015791171095925
+
+
+# name: beta_pk
+# type: scalar
+2.9597859287977322
+
+
+# name: r_pk
+# type: scalar
+39.072975566702503
+
+
+# name: dr_pk
+# type: scalar
+1.6687611130329079
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.087651135005282987
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.06853964894120157
+
+
+# name: t90
+# type: scalar
+0.31000000000000005
+
+
+# name: beta_ss
+# type: scalar
+2.68684510734266
+
+
+# name: ay_ss
+# type: scalar
+6.789979634070348
+
+
+# name: ay_tgt
+# type: scalar
+6.8776307690756262
+
+
+# name: Kus_ach
+# type: scalar
+-0.82796564809600626
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.27149992587243621
+
+
+# name: ay_pk
+# type: scalar
+5.956688928652877
+
+
+# name: beta_pk
+# type: scalar
+0.45203078461999724
+
+
+# name: r_pk
+# type: scalar
+14.511398775125549
+
+
+# name: dr_pk
+# type: scalar
+1.0387136431658492
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.13109463263004867
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+7.9634150185810881
+
+
+# name: t90
+# type: scalar
+0.29600000000000004
+
+
+# name: beta_ss
+# type: scalar
+0.12534595712122809
+
+
+# name: ay_ss
+# type: scalar
+5.8519840210931324
+
+
+# name: ay_tgt
+# type: scalar
+5.9830786537231697
+
+
+# name: Kus_ach
+# type: scalar
+2.5960090607091195
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.77450362597596167
+
+
+# name: ay_pk
+# type: scalar
+7.4705192121976411
+
+
+# name: beta_pk
+# type: scalar
+0.97993524070138982
+
+
+# name: r_pk
+# type: scalar
+15.171403424450505
+
+
+# name: dr_pk
+# type: scalar
+1.2034559291259335
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.61664910861215039
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+26.822119976659064
+
+
+# name: t90
+# type: scalar
+0.35999999999999999
+
+
+# name: beta_ss
+# type: scalar
+-0.89144593603571376
+
+
+# name: ay_ss
+# type: scalar
+7.2437607915866726
+
+
+# name: ay_tgt
+# type: scalar
+7.8604099001988121
+
+
+# name: Kus_ach
+# type: scalar
+2.8204523883752377
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: e_des
+# type: scalar
+0.59112161000142793
+
+
+# name: ay_pk
+# type: scalar
+5.8397183128860686
+
+
+# name: beta_pk
+# type: scalar
+0.71964676400502114
+
+
+# name: r_pk
+# type: scalar
+16.400263194081511
+
+
+# name: dr_pk
+# type: scalar
+1.0438619081298499
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: cone
+# type: scalar
+0.057125628624847935
+
+
+# name: path_rms
+# type: scalar
+0.2406592720953912
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+1.1683341891495624
+
+
+# name: ay_pk
+# type: scalar
+8.84423491375866
+
+
+# name: beta_pk
+# type: scalar
+1.107696188531281
+
+
+# name: r_pk
+# type: scalar
+25.057513357575949
+
+
+# name: dr_pk
+# type: scalar
+2.6334098590088448
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+1.1412840332420113
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+9.5958843093181478
+
+
+# name: t90
+# type: scalar
+1.232
+
+
+# name: beta_ss
+# type: scalar
+-0.025781979385787891
+
+
+# name: ay_ss
+# type: scalar
+8.6687159667579898
+
+
+# name: ay_tgt
+# type: scalar
+9.8100000000000271
+
+
+# name: Kus_ach
+# type: scalar
+5.936029977739989
+
+
+# name: Kus_des
+# type: scalar
+2.2076121712426735
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.21300308332702692
+
+
+# name: ay_pk
+# type: scalar
+6.7768737897128206
+
+
+# name: beta_pk
+# type: scalar
+2.8555750986904305
+
+
+# name: r_pk
+# type: scalar
+38.926014336469308
+
+
+# name: dr_pk
+# type: scalar
+1.2182047784950067
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.11271214470225907
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+0.058914520869746134
+
+
+# name: t90
+# type: scalar
+0.18600000000000005
+
+
+# name: beta_ss
+# type: scalar
+2.7233341508012292
+
+
+# name: ay_ss
+# type: scalar
+6.7661414636925725
+
+
+# name: ay_tgt
+# type: scalar
+6.8788536083948326
+
+
+# name: Kus_ach
+# type: scalar
+-0.77418373103532456
+
+
+# name: Kus_des
+# type: scalar
+-1
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+0.47200874812503102
+
+
+# name: ay_pk
+# type: scalar
+5.5897419728222859
+
+
+# name: beta_pk
+# type: scalar
+0.67162274727092264
+
+
+# name: r_pk
+# type: scalar
+13.121993758568104
+
+
+# name: dr_pk
+# type: scalar
+1.0829405730032071
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+0.4077068793838598
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+2.5837541439965195
+
+
+# name: t90
+# type: scalar
+0.53000000000000003
+
+
+# name: beta_ss
+# type: scalar
+0.32536792864181452
+
+
+# name: ay_ss
+# type: scalar
+5.5760062592024928
+
+
+# name: ay_tgt
+# type: scalar
+5.9837131385863529
+
+
+# name: Kus_ach
+# type: scalar
+2.8454884342296349
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 15
+# name: e_des
+# type: scalar
+1.4125322668443721
+
+
+# name: ay_pk
+# type: scalar
+6.5418198009882591
+
+
+# name: beta_pk
+# type: scalar
+0.47172024288383713
+
+
+# name: r_pk
+# type: scalar
+11.526527866951049
+
+
+# name: dr_pk
+# type: scalar
+1.4356046332233559
+
+
+# name: dr_sat
+# type: scalar
+0
+
+
+# name: e_ss
+# type: scalar
+1.4365479383263782
+
+
+# name: ay_os
+# type: scalar
+0
+
+
+# name: r_os
+# type: scalar
+9.4456445898979169
+
+
+# name: t90
+# type: scalar
+NaN
+
+
+# name: beta_ss
+# type: scalar
+-0.0250814088382217
+
+
+# name: ay_ss
+# type: scalar
+6.4264536751329082
+
+
+# name: ay_tgt
+# type: scalar
+7.8630016134592875
+
+
+# name: Kus_ach
+# type: scalar
+3.3383586288422142
+
+
+# name: Kus_des
+# type: scalar
+2.5
+
+
+
+
+
+
+
+# name: S
+# type: struct
+# ndims: 2
+ 1 5
+# length: 6
+# name: name
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+DLC 80 km/h
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+J-turn 8 deg
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Step 10 deg @10
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 14
+Step 3 deg @25
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 14
+Step 3 deg @35
+
+
+
+
+
+# name: type
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 3
+dlc
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 5
+steer
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 5
+steer
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 5
+steer
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 5
+steer
+
+
+
+
+
+# name: Vx
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: scalar
+22.199999999999999
+
+
+
+# name: <cell-element>
+# type: scalar
+22.199999999999999
+
+
+
+# name: <cell-element>
+# type: scalar
+10
+
+
+
+# name: <cell-element>
+# type: scalar
+25
+
+
+
+# name: <cell-element>
+# type: scalar
+35
+
+
+
+
+
+# name: T
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: scalar
+6.5
+
+
+
+# name: <cell-element>
+# type: scalar
+4
+
+
+
+# name: <cell-element>
+# type: scalar
+4.5
+
+
+
+# name: <cell-element>
+# type: scalar
+4.5
+
+
+
+# name: <cell-element>
+# type: scalar
+4.5
+
+
+
+
+
+# name: df
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: null_matrix
+# rows: 0
+# columns: 0
+
+
+
+# name: <cell-element>
+# type: function handle
+@<anonymous>
+@(t) ramp (deg2rad (8), t)
+# length: 1
+# name: ramp
+# type: function handle
+@<anonymous>
+@(A, t) A * min (max ((t - 0.5) / 0.15, 0), 1)
+
+
+
+
+
+# name: <cell-element>
+# type: function handle
+@<anonymous>
+@(t) ramp (deg2rad (10), t)
+# length: 1
+# name: ramp
+# type: function handle
+@<anonymous>
+@(A, t) A * min (max ((t - 0.5) / 0.15, 0), 1)
+
+
+
+
+
+# name: <cell-element>
+# type: function handle
+@<anonymous>
+@(t) ramp (deg2rad (3), t)
+# length: 1
+# name: ramp
+# type: function handle
+@<anonymous>
+@(A, t) A * min (max ((t - 0.5) / 0.15, 0), 1)
+
+
+
+
+
+# name: <cell-element>
+# type: function handle
+@<anonymous>
+@(t) ramp (deg2rad (3), t)
+# length: 1
+# name: ramp
+# type: function handle
+@<anonymous>
+@(A, t) A * min (max ((t - 0.5) / 0.15, 0), 1)
+
+
+
+
+
+
+
+# name: t_ss
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: scalar
+0
+
+
+
+# name: <cell-element>
+# type: scalar
+1
+
+
+
+# name: <cell-element>
+# type: scalar
+1
+
+
+
+# name: <cell-element>
+# type: scalar
+1
+
+
+
+# name: <cell-element>
+# type: scalar
+1
+
+
+
+
+
+
+
+# name: cfgs
+# type: cell
+# rows: 6
+# columns: 3
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 7
+Passive
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 1
+P
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 2
+PI
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 5
+PI+GS
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 8
+PI+GS+FF
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 7
+FF only
+
+
+
+# name: <cell-element>
+# type: bool
+0
+
+
+# name: <cell-element>
+# type: bool
+1
+
+
+# name: <cell-element>
+# type: bool
+1
+
+
+# name: <cell-element>
+# type: bool
+1
+
+
+# name: <cell-element>
+# type: bool
+1
+
+
+# name: <cell-element>
+# type: bool
+1
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: FF_on
+# type: scalar
+0
+
+
+# name: GS_on
+# type: scalar
+0
+
+
+# name: AW_on
+# type: scalar
+0
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: FF_on
+# type: scalar
+0
+
+
+# name: GS_on
+# type: scalar
+0
+
+
+# name: AW_on
+# type: scalar
+1
+
+
+# name: gain_set
+# type: sq_string
+# elements: 1
+# length: 1
+p
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: FF_on
+# type: scalar
+0
+
+
+# name: GS_on
+# type: scalar
+0
+
+
+# name: AW_on
+# type: scalar
+1
+
+
+# name: gain_set
+# type: sq_string
+# elements: 1
+# length: 2
+pi
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: FF_on
+# type: scalar
+0
+
+
+# name: GS_on
+# type: scalar
+1
+
+
+# name: AW_on
+# type: scalar
+1
+
+
+# name: gain_set
+# type: sq_string
+# elements: 1
+# length: 2
+pi
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: FF_on
+# type: scalar
+1
+
+
+# name: GS_on
+# type: scalar
+1
+
+
+# name: AW_on
+# type: scalar
+1
+
+
+# name: gain_set
+# type: sq_string
+# elements: 1
+# length: 5
+ff_pi
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 4
+# name: FF_on
+# type: scalar
+1
+
+
+# name: GS_on
+# type: scalar
+1
+
+
+# name: AW_on
+# type: scalar
+1
+
+
+# name: FB_on
+# type: scalar
+0
+
+
+
+
+
+
+

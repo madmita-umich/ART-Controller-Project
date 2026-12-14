@@ -10,34 +10,6 @@ function res = sine_steer_sim(Vx_test, f_hz, opts)
 %     A = ay_amp * (L + Kus_des(Vx)*Vx^2) / Vx^2
 %   Speed is held by speed_controller. The first opts.n_settle cycles are
 %   discarded; the response is evaluated over the next opts.n_meas cycles.
-%
-%   opts fields (all optional):
-%     flags      : art_controller flags (default FF/GS/AW all off)
-%     art_active : false -> passive vehicle (default true)
-%     ay_amp     : target a_y amplitude [m/s^2]          (default 4)
-%     n_settle   : cycles discarded before evaluation      (default 1.5)
-%     n_meas     : cycles evaluated                        (default 2)
-%     dt         : time step [s]                           (default 0.002)
-%     t0         : straight-line lead-in before the sine [s] (default 0.5)
-%     keep_hist  : store time histories (default true)
-%
-%   The tracking error is measured against the REFERENCE-MODEL target
-%   a_y,ref = reference_model(delta_f, Vx) (model following: linear bicycle
-%   model with the desired understeer gradient), the same signal art_controller tracks,
-%   so the evaluation and the controller agree on what "good tracking" is.
-%
-%   res fields:
-%     rms_e        RMS of a_y,ref - a_y over the window [m/s^2]
-%     rms_e_raw    RMS of a_y,des - a_y (instantaneous steady-state target)
-%     gain         |a_y| / |a_y,ref| at f_hz (least-squares sine fit)
-%     phase_deg    phase of a_y relative to a_y,ref [deg] (negative = lag)
-%     dr_peak      peak actual rear steer [deg]
-%     rate_frac    fraction of the window spent at the actuator rate limit
-%     beta_peak    peak |sideslip| [deg]
-%     r_peak       peak |yaw rate| [deg/s]
-%     Vx_dev       max |Vx - Vx_test| [m/s]
-%     ok           false if the run blew up (non-finite states)
-%     t, df, ay, ay_des, ay_ref, dr, beta, r, Vx   (time histories, if keep_hist)
 
     if nargin < 3, opts = struct(); end
     def = struct('flags', struct('FF_on',0,'GS_on',0,'AW_on',0), 'art_active', true, ...
@@ -64,15 +36,13 @@ function res = sine_steer_sim(Vx_test, f_hz, opts)
     st = struct('xi', 0, 'e_prev', 0);
     sc = struct('I', 0);
     ay = 0;
-    rs = [];                                % reference-model state (evaluation copy)
     simulate_actuator([], [], [], true);
 
-    ayh = zeros(1,N); aydh = ayh; ayrh = ayh; drh = ayh; ddrh = ayh; bh = ayh; rh = ayh; vxh = ayh;
+    ayh = zeros(1,N); aydh = ayh; drh = ayh; ddrh = ayh; bh = ayh; rh = ayh; vxh = ayh;
     ok = true;
     for i = 1:N
         df     = df_vec(i);
         ay_des = lookup_ay_des(Vx_g, df_g, AY_des_mat, x(1), df);
-        [ay_ref, rs] = reference_model(df, x(1), dt, rs, veh);
 
         if opts.art_active
             [dr_cmd, st] = art_controller(ay_des, ay, x(1), df, dt, st, opts.flags, veh);
@@ -88,7 +58,7 @@ function res = sine_steer_sim(Vx_test, f_hz, opts)
         ay = out.ay;
         x  = x + dx * dt;
 
-        ayh(i) = ay; aydh(i) = ay_des; ayrh(i) = ay_ref; drh(i) = dr_act(end); ddrh(i) = ddr(end);
+        ayh(i) = ay; aydh(i) = ay_des; drh(i) = dr_act(end); ddrh(i) = ddr(end);
         bh(i) = out.beta; rh(i) = x(3); vxh(i) = x(1);
 
         if ~all(isfinite(x)) || abs(x(3)) > 5
@@ -102,18 +72,17 @@ function res = sine_steer_sim(Vx_test, f_hz, opts)
     w   = (t_vec >= t_w) & (1:N <= i);
     res.ok = ok;
     if ~ok || nnz(w) < 10
-        res.rms_e = Inf; res.rms_e_raw = Inf; res.gain = NaN; res.phase_deg = NaN; res.dr_peak = NaN;
+        res.rms_e = Inf; res.gain = NaN; res.phase_deg = NaN; res.dr_peak = NaN;
         res.rate_frac = 1; res.beta_peak = NaN; res.r_peak = NaN; res.Vx_dev = NaN;
     else
-        e = ayrh(w) - ayh(w);
+        e = aydh(w) - ayh(w);
         res.rms_e     = sqrt(mean(e.^2));
-        res.rms_e_raw = sqrt(mean((aydh(w) - ayh(w)).^2));
 
         % Least-squares fit of y = a*sin + b*cos + c at the test frequency
         tw  = t_vec(w);
         Phi = [sin(2*pi*f_hz*tw(:)), cos(2*pi*f_hz*tw(:)), ones(numel(tw),1)];
         p_y = Phi \ ayh(w)';
-        p_r = Phi \ ayrh(w)';
+        p_r = Phi \ aydh(w)';
         Y = p_y(1) + 1i*p_y(2);   R = p_r(1) + 1i*p_r(2);
         res.gain      = abs(Y) / abs(R);
         res.phase_deg = rad2deg(angle(Y / R));
@@ -127,7 +96,7 @@ function res = sine_steer_sim(Vx_test, f_hz, opts)
     res.A_deg = rad2deg(A);
 
     if opts.keep_hist
-        res.t = t_vec; res.df = df_vec; res.ay = ayh; res.ay_des = aydh; res.ay_ref = ayrh;
+        res.t = t_vec; res.df = df_vec; res.ay = ayh; res.ay_des = aydh;
         res.dr = drh; res.beta = bh; res.r = rh; res.Vx = vxh;
     end
 end

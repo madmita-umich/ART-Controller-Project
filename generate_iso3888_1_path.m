@@ -14,23 +14,6 @@ function [path_X, path_Y, lanes] = generate_iso3888_1_path(dx_resolution, veh_wi
 %   lanes          : struct array, one per coned lane (sections 1, 3, 5, 6):
 %                    .name, .x0, .x1 (start/end X), .yc (lane centre),
 %                    .b (lane width). Cone lines are at yc +/- b/2.
-%
-% ISO 3888-1:2018 track (total 125 m):
-%   Section 1  15 m  entry lane     b = 1.1*W + 0.25
-%   Section 2  30 m  lane change
-%   Section 3  25 m  offset lane    b = 1.2*W + 0.25, lateral offset 3.5 m
-%   Section 4  25 m  lane change back
-%   Section 5  15 m  exit lane      b = 1.3*W + 0.25
-%   Section 6  15 m  exit lane      b = 1.3*W + 0.25
-%
-% Centreline peak lateral acceleration, a = pi^2*h*V^2/(2*l^2), at 80 km/h:
-%   section 2 (l = 30 m): ~9.5 m/s^2 (0.97 g)
-%   section 4 (l = 25 m): ~13.7 m/s^2 (1.4 g) -> beyond mu = 1; the second
-%   lane change is a limit-handling event, as intended by a "severe" test.
-%
-% NOTE: lanes are centred on the reference line (lane 1/5/6 on y = 0,
-% lane 3 on y = 3.5 m). Check the exact edge alignment against the
-% standard's Figure 1 if cone positions need to be exact.
 
     if nargin < 1 || isempty(dx_resolution), dx_resolution = 0.1;  end
     if nargin < 2 || isempty(veh_width),     veh_width     = 1.80; end

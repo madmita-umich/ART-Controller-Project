@@ -7,7 +7,7 @@ function [Fx, Fy, info] = pacejka_tire(kappa, alpha, Fz, tire)
 %     kappa  longitudinal slip ratio [-]   (positive = driving)
 %     alpha  slip angle [rad]              (positive gives positive Fy)
 %     Fz     normal load [N]               (forces are zero for Fz <= 0)
-%     tire   parameter struct (load from tire_params.mat)
+%     tire   parameter struct (from get_art_params)
 %
 %   Outputs, in the tire frame:
 %     Fx     longitudinal force [N]

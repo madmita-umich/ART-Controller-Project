@@ -3,20 +3,6 @@ function [Tw, st] = speed_controller(Vx_ref, Vx, dt, st, veh)
 %
 %   [Tw, st] = speed_controller(Vx_ref, Vx, dt, st, veh)
 %
-%   PI control on the speed error plus a feedforward that cancels the known
-%   resistive forces (aerodynamic drag, rolling resistance, bearing loss).
-%   The PI part, through its integrator, removes whatever the feedforward
-%   does not cover, mainly the cornering drag of the steered tires.
-%   The vehicle is front-wheel drive, so torque goes to the front wheels;
-%   a negative torque brakes.
-%
-%     F_ff  = 0.5*rho*Af*Cd*Vx|Vx| + mu_rr*m*g + 4*c_brg*(Vx/Rw)/Rw
-%     F_cmd = F_ff + m*(Kp*e + I),   e = Vx_ref - Vx,   dI/dt = Ki*e
-%     T     = sat(F_cmd*Rw)  split equally between FL and FR
-%
-%   The integrator uses conditional integration (it stops integrating while
-%   the torque is saturated in the direction of the error).
-%
 %   Inputs:
 %     Vx_ref : Target longitudinal speed [m/s]
 %     Vx     : Current longitudinal speed [m/s]
